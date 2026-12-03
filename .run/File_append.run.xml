@@ -1,0 +1,11 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Файлы — задание 4 (append)" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="ru.mirea.kulikov.pr6.FileTasks" />
+    <option name="PROGRAM_PARAMETERS" value="append notes.txt" />
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+    <module name="PR6_Kulikov" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
